@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cqalhnadh32jo"]
+
+[ext_resource type="PackedScene" uid="uid://bh83mrgygh0jo" path="res://assets/props/radio.glb" id="1_5n5tc"]
+[ext_resource type="Script" uid="uid://7ayg8dfs1mxn" path="res://src/actors/radio/radio.gd" id="1_igbrh"]
+[ext_resource type="AudioStream" uid="uid://dqvqw10f0ugha" path="res://src/actors/radio/playlists/1.tres" id="3_4bxdu"]
+[ext_resource type="AudioStream" uid="uid://3nus274tyqob" path="res://assets/audio/station_1/04. Cicha noc.mp3" id="4_dcotj"]
+[ext_resource type="AudioStream" uid="uid://cekrix3f1wv5t" path="res://assets/audio/station_1/06. Gore gwiazda Jezusowi.mp3" id="5_emkbt"]
+[ext_resource type="AudioStream" uid="uid://cok12jvw77ot5" path="res://assets/audio/misc/74260__zmb94__am-radio-noise.wav" id="5_vio3t"]
+[ext_resource type="AudioStream" uid="uid://ccs65byaturtn" path="res://assets/audio/station_1/07. Bog sie rodzi.mp3" id="6_fpo16"]
+
+[sub_resource type="AudioStreamPlaylist" id="AudioStreamPlaylist_ici0w"]
+stream_count = 3
+stream_0 = ExtResource("4_dcotj")
+stream_1 = ExtResource("5_emkbt")
+stream_2 = ExtResource("6_fpo16")
+
+[node name="Radio" type="Node3D" unique_id=816949235 node_paths=PackedStringArray("static_player", "station_players")]
+visible = false
+script = ExtResource("1_igbrh")
+static_player = NodePath("Noise")
+station_players = [NodePath("Stations/Station1"), NodePath("Stations/Station2")]
+
+[node name="Model" parent="." unique_id=1044937440 instance=ExtResource("1_5n5tc")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0, 0, 0)
+
+[node name="Stations" type="Node" parent="." unique_id=83340619]
+
+[node name="Station1" type="AudioStreamPlayer" parent="Stations" unique_id=1987382977]
+stream = ExtResource("3_4bxdu")
+bus = &"RadioSignal"
+
+[node name="Station2" type="AudioStreamPlayer" parent="Stations" unique_id=682487493]
+stream = SubResource("AudioStreamPlaylist_ici0w")
+bus = &"RadioSignal"
+
+[node name="Noise" type="AudioStreamPlayer" parent="." unique_id=689647450]
+stream = ExtResource("5_vio3t")
+volume_db = -80.0
+
+[node name="Knob" type="Node3D" parent="." unique_id=945818908]
+
+[node name="Label3D" type="Label3D" parent="Knob" unique_id=1324501330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7262889, 0)
+text = "0%"

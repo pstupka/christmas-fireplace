@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://biytvwrs7kyjp"
+path="res://.godot/imported/Wall_Window.obj-253539b26776af1cb0ea84f69329b922.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Wall_Window.obj-253539b26776af1cb0ea84f69329b922.mesh"]
+
+source_file="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Wall_Window.obj"
+dest_files=["res://.godot/imported/Wall_Window.obj-253539b26776af1cb0ea84f69329b922.mesh", "res://.godot/imported/Wall_Window.obj-253539b26776af1cb0ea84f69329b922.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bitoudyq7e4fv"
+path="res://.godot/imported/candycane_small.obj-43ade8e5d1e945d1fa4cc636f61459cb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/candycane_small.obj-43ade8e5d1e945d1fa4cc636f61459cb.mesh"]
+
+source_file="res://assets/KayKit_Holiday_Bits_1.0_FREE/Assets/obj/candycane_small.obj"
+dest_files=["res://.godot/imported/candycane_small.obj-43ade8e5d1e945d1fa4cc636f61459cb.mesh", "res://.godot/imported/candycane_small.obj-43ade8e5d1e945d1fa4cc636f61459cb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

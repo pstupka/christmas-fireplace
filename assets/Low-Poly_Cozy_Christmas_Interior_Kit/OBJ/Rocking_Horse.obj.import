@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ce21t3p442hxe"
+path="res://.godot/imported/Rocking_Horse.obj-79ab02b7877c480e0311bbdbbadcc53e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Rocking_Horse.obj-79ab02b7877c480e0311bbdbbadcc53e.mesh"]
+
+source_file="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Rocking_Horse.obj"
+dest_files=["res://.godot/imported/Rocking_Horse.obj-79ab02b7877c480e0311bbdbbadcc53e.mesh", "res://.godot/imported/Rocking_Horse.obj-79ab02b7877c480e0311bbdbbadcc53e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

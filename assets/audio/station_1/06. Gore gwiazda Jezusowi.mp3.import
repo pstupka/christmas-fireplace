@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cekrix3f1wv5t"
+path="res://.godot/imported/06. Gore gwiazda Jezusowi.mp3-9d263b8a2cfecbdea29f12dbae589f0b.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/station_1/06. Gore gwiazda Jezusowi.mp3"
+dest_files=["res://.godot/imported/06. Gore gwiazda Jezusowi.mp3-9d263b8a2cfecbdea29f12dbae589f0b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

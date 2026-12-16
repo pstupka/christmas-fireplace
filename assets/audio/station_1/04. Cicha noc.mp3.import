@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://3nus274tyqob"
+path="res://.godot/imported/04. Cicha noc.mp3-a2dcba9d1eb5f71432ec61752cf8e588.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/station_1/04. Cicha noc.mp3"
+dest_files=["res://.godot/imported/04. Cicha noc.mp3-a2dcba9d1eb5f71432ec61752cf8e588.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

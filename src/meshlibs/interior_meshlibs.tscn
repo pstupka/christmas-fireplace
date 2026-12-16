@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cjkf0vans2u1d"]
+
+[ext_resource type="ArrayMesh" uid="uid://ci62vqfjiyqp" path="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Fireplace.obj" id="1_kgs1h"]
+[ext_resource type="ArrayMesh" uid="uid://dxtt1jerybj1m" path="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Wall_Door.obj" id="2_ccc04"]
+[ext_resource type="ArrayMesh" uid="uid://b0p5u5uorjisv" path="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Wall_Garland.obj" id="3_50c0m"]
+[ext_resource type="ArrayMesh" uid="uid://bp6728hrdb3tk" path="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Wall_Plain.obj" id="4_hi74a"]
+[ext_resource type="ArrayMesh" uid="uid://biytvwrs7kyjp" path="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Wall_Window.obj" id="5_6tenq"]
+[ext_resource type="ArrayMesh" uid="uid://ct7f8dpjjp5s2" path="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Floor_Planks.obj" id="6_ccc04"]
+
+[node name="InteriorMeshlib" type="Node3D" unique_id=1741919595]
+
+[node name="Fireplace" type="MeshInstance3D" parent="." unique_id=974543356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.33956707, 0, 0.60857487)
+mesh = ExtResource("1_kgs1h")
+
+[node name="WallDoor" type="MeshInstance3D" parent="." unique_id=1072095086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.57039297, 0, -0.055156946)
+mesh = ExtResource("2_ccc04")
+
+[node name="WallGarland" type="MeshInstance3D" parent="." unique_id=1256482334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.57039297, 0, -0.055156946)
+mesh = ExtResource("3_50c0m")
+
+[node name="WallPlain" type="MeshInstance3D" parent="." unique_id=1248867818]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8312273, -0.10373902, 0.64693)
+mesh = ExtResource("4_hi74a")
+
+[node name="WallWindow" type="MeshInstance3D" parent="." unique_id=987674865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.57039297, 0, -0.055156946)
+mesh = ExtResource("5_6tenq")
+
+[node name="FloorPlanks" type="MeshInstance3D" parent="." unique_id=845101826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19139683, 0, 1.9671435)
+mesh = ExtResource("6_ccc04")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ccs65byaturtn"
+path="res://.godot/imported/07. Bog sie rodzi.mp3-b30d4e99147bd75c0a9e2d546b186001.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/station_1/07. Bog sie rodzi.mp3"
+dest_files=["res://.godot/imported/07. Bog sie rodzi.mp3-b30d4e99147bd75c0a9e2d546b186001.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,11 @@
+[gd_resource type="AudioStreamPlaylist" format=3 uid="uid://ch0jpyqk4hew2"]
+
+[ext_resource type="AudioStream" uid="uid://3nus274tyqob" path="res://assets/audio/station_1/04. Cicha noc.mp3" id="1_eym0s"]
+[ext_resource type="AudioStream" uid="uid://cekrix3f1wv5t" path="res://assets/audio/station_1/06. Gore gwiazda Jezusowi.mp3" id="2_o7q5a"]
+[ext_resource type="AudioStream" uid="uid://ccs65byaturtn" path="res://assets/audio/station_1/07. Bog sie rodzi.mp3" id="3_51iwg"]
+
+[resource]
+stream_count = 3
+stream_0 = ExtResource("1_eym0s")
+stream_1 = ExtResource("2_o7q5a")
+stream_2 = ExtResource("3_51iwg")

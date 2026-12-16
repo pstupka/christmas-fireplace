@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bmcyghxiscvwv"
+path="res://.godot/imported/10. Bracia, patrzcie jeno (instrumental).mp3-e352d18738d80477ce31b8550b9b821f.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/station_1/10. Bracia, patrzcie jeno (instrumental).mp3"
+dest_files=["res://.godot/imported/10. Bracia, patrzcie jeno (instrumental).mp3-e352d18738d80477ce31b8550b9b821f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

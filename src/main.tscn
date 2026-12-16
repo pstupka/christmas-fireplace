@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://5u0ei0n10liu"]
+
+[ext_resource type="Script" uid="uid://hansekl0mdhi" path="res://src/main.gd" id="1_5mrjc"]
+[ext_resource type="MeshLibrary" uid="uid://d0oyw4ho2ghpy" path="res://assets/meshlibs/interior_meshlib.res" id="1_eewff"]
+[ext_resource type="ArrayMesh" uid="uid://ci62vqfjiyqp" path="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Fireplace.obj" id="2_gh0ne"]
+[ext_resource type="ArrayMesh" uid="uid://bp2h58gmppwdq" path="res://assets/Low-Poly_Cozy_Christmas_Interior_Kit/OBJ/Armchair.obj" id="4_3cfgd"]
+[ext_resource type="ArrayMesh" uid="uid://2cgq1ji050qr" path="res://assets/KayKit_Holiday_Bits_1.0_FREE/Assets/obj/christmas_tree_decorated.obj" id="4_fyndt"]
+[ext_resource type="PackedScene" uid="uid://dlgsq03w1vlp8" path="res://assets/props/table_round_small.glb" id="4_kmhfv"]
+[ext_resource type="Material" uid="uid://l7nsmdifbba8" path="res://assets/materials/wooden_floor.tres" id="6_kmhfv"]
+[ext_resource type="PackedScene" uid="uid://cqalhnadh32jo" path="res://src/actors/radio/radio.tscn" id="7_rlaii"]
+
+[sub_resource type="Environment" id="Environment_a23fy"]
+background_color = Color(0.92, 0.92, 0.92, 1)
+tonemap_mode = 2
+ssr_fade_in = 0.28978077
+ssr_fade_out = 0.045752686
+ssr_depth_tolerance = 89.01
+ssao_radius = 0.01
+ssao_intensity = 0.94
+ssao_sharpness = 1.0
+ssao_light_affect = 1.0
+sdfgi_use_occlusion = true
+glow_enabled = true
+glow_intensity = 0.94
+glow_bloom = 0.13
+glow_blend_mode = 0
+
+[sub_resource type="AudioStreamPlaylist" id="AudioStreamPlaylist_fyndt"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_a23fy"]
+material = ExtResource("6_kmhfv")
+size = Vector2(15, 15)
+
+[node name="Main" type="Node3D" unique_id=1384147514]
+script = ExtResource("1_5mrjc")
+
+[node name="Walls" type="GridMap" parent="." unique_id=310750334]
+mesh_library = ExtResource("1_eewff")
+data = {
+"cells": PackedInt32Array(2, 0, 1441795, 2, 1, 1441795, 2, 2, 1441793, 2, 3, 1441795, 1, 0, 4, 0, 0, 4, 65535, 0, 3, 65534, 0, 3, 65533, 0, 3, 65532, 0, 3, 4, 1, 1441797)
+}
+metadata/_editor_floor_ = Vector3(0, 1, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=640864034]
+environment = SubResource("Environment_a23fy")
+
+[node name="Props" type="Node3D" parent="." unique_id=1206170221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08, 0)
+
+[node name="Fireplace" type="MeshInstance3D" parent="Props" unique_id=480999477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38, 0, 1.444)
+mesh = ExtResource("2_gh0ne")
+
+[node name="Armchair" type="MeshInstance3D" parent="Props" unique_id=570141389]
+transform = Transform3D(0.5358393, 0, -0.84431994, 0, 1, 0, 0.84431994, 0, 0.5358393, 3.6549258, 0, 4.5800505)
+mesh = ExtResource("4_3cfgd")
+
+[node name="Radio" parent="Props" unique_id=816949235 instance=ExtResource("7_rlaii")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.048407674, 0.59145784, 4.0673447)
+visible = true
+
+[node name="Table" parent="Props" unique_id=314148790 instance=ExtResource("4_kmhfv")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 4.261042)
+
+[node name="ChristmasTreeDecorated" type="MeshInstance3D" parent="." unique_id=909930314]
+transform = Transform3D(0.57492733, 0, 0, 0, 0.57492733, 0, 0, 0, 0.57492733, 3.6394353, 1.0682385, 2.456848)
+mesh = ExtResource("4_fyndt")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1093716937]
+transform = Transform3D(0.975004, -0.035482615, -0.21933594, 0.11507293, 0.9250983, 0.3618724, 0.19006708, -0.37806672, 0.9060576, 0, 2.9965239, 7.8316474)
+visible = false
+light_energy = 1.571
+shadow_enabled = true
+shadow_normal_bias = 3.143
+shadow_opacity = 0.44
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=733147384]
+stream = SubResource("AudioStreamPlaylist_fyndt")
+autoplay = true
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1264484267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0835474, 2.5550547, 6.805914)
+light_color = Color(1, 0.9866667, 0.9, 1)
+light_energy = 2.486
+shadow_enabled = true
+shadow_opacity = 0.55
+shadow_blur = 3.442
+omni_range = 20.0
+
+[node name="Floor" type="MeshInstance3D" parent="." unique_id=1781833413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1442914, 1.0619931, 4.1708937)
+mesh = SubResource("PlaneMesh_a23fy")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=842933838]
+transform = Transform3D(0.8201643, 0, -0.5721281, 0, 1, 0, 0.5721281, 0, 0.8201643, -0.7530812, 2.0320134, 5.6128078)
+fov = 60.0

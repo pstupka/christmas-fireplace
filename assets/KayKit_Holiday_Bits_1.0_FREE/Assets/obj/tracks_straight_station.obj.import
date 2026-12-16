@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d1pv7mx7k00ro"
+path="res://.godot/imported/tracks_straight_station.obj-dfbe729c53112f280ec1ce22d331f598.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tracks_straight_station.obj-dfbe729c53112f280ec1ce22d331f598.mesh"]
+
+source_file="res://assets/KayKit_Holiday_Bits_1.0_FREE/Assets/obj/tracks_straight_station.obj"
+dest_files=["res://.godot/imported/tracks_straight_station.obj-dfbe729c53112f280ec1ce22d331f598.mesh", "res://.godot/imported/tracks_straight_station.obj-dfbe729c53112f280ec1ce22d331f598.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

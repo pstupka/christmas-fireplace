@@ -1,0 +1,11 @@
+[gd_resource type="AudioStreamPlaylist" format=3 uid="uid://dqvqw10f0ugha"]
+
+[ext_resource type="AudioStream" uid="uid://cox8ee3n7acli" path="res://assets/audio/station_1/01. Medrcy swiata, monarchowie.mp3" id="1_spak6"]
+[ext_resource type="AudioStream" uid="uid://bvg3dt2mbkgmq" path="res://assets/audio/station_1/02. Aniol pasterzom mowil.mp3" id="2_ef3l7"]
+[ext_resource type="AudioStream" uid="uid://jl6a4qptavd3" path="res://assets/audio/station_1/03. Bracia, patrzcie jeno.mp3" id="3_1suo6"]
+
+[resource]
+stream_count = 3
+stream_0 = ExtResource("1_spak6")
+stream_1 = ExtResource("2_ef3l7")
+stream_2 = ExtResource("3_1suo6")

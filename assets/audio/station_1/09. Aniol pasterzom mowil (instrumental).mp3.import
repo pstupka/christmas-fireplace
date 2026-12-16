@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cev8nwl3j56c"
+path="res://.godot/imported/09. Aniol pasterzom mowil (instrumental).mp3-516dc31d9e5eb28b3f16851a9ef57415.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/station_1/09. Aniol pasterzom mowil (instrumental).mp3"
+dest_files=["res://.godot/imported/09. Aniol pasterzom mowil (instrumental).mp3-516dc31d9e5eb28b3f16851a9ef57415.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
